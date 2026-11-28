@@ -170,6 +170,7 @@ Problem statements belong to their respective owners. This repository is for per
 | [0584-find-customer-referee](https://github.com/radhe-8075/Leetcode/tree/main/0584-find-customer-referee/) | Easy |
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/radhe-8075/Leetcode/tree/main/0586-customer-placing-the-largest-number-of-orders/) | Easy |
 | [0595-big-countries](https://github.com/radhe-8075/Leetcode/tree/main/0595-big-countries/) | Easy |
+| [0596-classes-with-at-least-5-students](https://github.com/radhe-8075/Leetcode/tree/main/0596-classes-with-at-least-5-students/) | Easy |
 | [0620-not-boring-movies](https://github.com/radhe-8075/Leetcode/tree/main/0620-not-boring-movies/) | Easy |
 | [1148-article-views-i](https://github.com/radhe-8075/Leetcode/tree/main/1148-article-views-i/) | Easy |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/radhe-8075/Leetcode/tree/main/1378-replace-employee-id-with-the-unique-identifier/) | Easy |
