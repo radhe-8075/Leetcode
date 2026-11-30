@@ -196,6 +196,7 @@ Problem statements belong to their respective owners. This repository is for per
 | [0189-rotate-array](https://github.com/radhe-8075/Leetcode/tree/main/0189-rotate-array/) | Medium |
 | [0263-ugly-number](https://github.com/radhe-8075/Leetcode/tree/main/0263-ugly-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/radhe-8075/Leetcode/tree/main/0509-fibonacci-number/) | Easy |
+| [0728-self-dividing-numbers](https://github.com/radhe-8075/Leetcode/tree/main/0728-self-dividing-numbers/) | Easy |
 | [1015-smallest-integer-divisible-by-k](https://github.com/radhe-8075/Leetcode/tree/main/1015-smallest-integer-divisible-by-k/) | Medium |
 | [2221-find-triangular-sum-of-an-array](https://github.com/radhe-8075/Leetcode/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2485-find-the-pivot-integer](https://github.com/radhe-8075/Leetcode/tree/main/2485-find-the-pivot-integer/) | Easy |
