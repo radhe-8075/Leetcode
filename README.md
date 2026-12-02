@@ -180,6 +180,7 @@ Problem statements belong to their respective owners. This repository is for per
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/radhe-8075/Leetcode/tree/main/1141-user-activity-for-the-past-30-days-i/) | Easy |
 | [1148-article-views-i](https://github.com/radhe-8075/Leetcode/tree/main/1148-article-views-i/) | Easy |
 | [1193-monthly-transactions-i](https://github.com/radhe-8075/Leetcode/tree/main/1193-monthly-transactions-i/) | Medium |
+| [1280-students-and-examinations](https://github.com/radhe-8075/Leetcode/tree/main/1280-students-and-examinations/) | Easy |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/radhe-8075/Leetcode/tree/main/1378-replace-employee-id-with-the-unique-identifier/) | Easy |
 | [1527-patients-with-a-condition](https://github.com/radhe-8075/Leetcode/tree/main/1527-patients-with-a-condition/) | Easy |
 | [1667-fix-names-in-a-table](https://github.com/radhe-8075/Leetcode/tree/main/1667-fix-names-in-a-table/) | Easy |
