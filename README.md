@@ -212,6 +212,7 @@ Problem statements belong to their respective owners. This repository is for per
 | [0728-self-dividing-numbers](https://github.com/radhe-8075/Leetcode/tree/main/0728-self-dividing-numbers/) | Easy |
 | [1015-smallest-integer-divisible-by-k](https://github.com/radhe-8075/Leetcode/tree/main/1015-smallest-integer-divisible-by-k/) | Medium |
 | [1137-n-th-tribonacci-number](https://github.com/radhe-8075/Leetcode/tree/main/1137-n-th-tribonacci-number/) | Easy |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/radhe-8075/Leetcode/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [2221-find-triangular-sum-of-an-array](https://github.com/radhe-8075/Leetcode/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2485-find-the-pivot-integer](https://github.com/radhe-8075/Leetcode/tree/main/2485-find-the-pivot-integer/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/radhe-8075/Leetcode/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
@@ -395,6 +396,7 @@ Problem statements belong to their respective owners. This repository is for per
 | ------- | ------- |
 | [0136-single-number](https://github.com/radhe-8075/Leetcode/tree/main/0136-single-number/) | Easy |
 | [0645-set-mismatch](https://github.com/radhe-8075/Leetcode/tree/main/0645-set-mismatch/) | Easy |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/radhe-8075/Leetcode/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
