@@ -157,6 +157,7 @@ Problem statements belong to their respective owners. This repository is for per
 | [0392-is-subsequence](https://github.com/radhe-8075/Leetcode/tree/main/0392-is-subsequence/) | Easy |
 | [0509-fibonacci-number](https://github.com/radhe-8075/Leetcode/tree/main/0509-fibonacci-number/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/radhe-8075/Leetcode/tree/main/0678-valid-parenthesis-string/) | Medium |
+| [1137-n-th-tribonacci-number](https://github.com/radhe-8075/Leetcode/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/radhe-8075/Leetcode/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 ## Simulation
 | Problem Name | Difficulty |
@@ -208,6 +209,7 @@ Problem statements belong to their respective owners. This repository is for per
 | [0509-fibonacci-number](https://github.com/radhe-8075/Leetcode/tree/main/0509-fibonacci-number/) | Easy |
 | [0728-self-dividing-numbers](https://github.com/radhe-8075/Leetcode/tree/main/0728-self-dividing-numbers/) | Easy |
 | [1015-smallest-integer-divisible-by-k](https://github.com/radhe-8075/Leetcode/tree/main/1015-smallest-integer-divisible-by-k/) | Medium |
+| [1137-n-th-tribonacci-number](https://github.com/radhe-8075/Leetcode/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [2221-find-triangular-sum-of-an-array](https://github.com/radhe-8075/Leetcode/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2485-find-the-pivot-integer](https://github.com/radhe-8075/Leetcode/tree/main/2485-find-the-pivot-integer/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/radhe-8075/Leetcode/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
@@ -363,6 +365,7 @@ Problem statements belong to their respective owners. This repository is for per
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/radhe-8075/Leetcode/tree/main/0070-climbing-stairs/) | Easy |
 | [0509-fibonacci-number](https://github.com/radhe-8075/Leetcode/tree/main/0509-fibonacci-number/) | Easy |
+| [1137-n-th-tribonacci-number](https://github.com/radhe-8075/Leetcode/tree/main/1137-n-th-tribonacci-number/) | Easy |
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
