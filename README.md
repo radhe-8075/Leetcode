@@ -200,6 +200,7 @@ Problem statements belong to their respective owners. This repository is for per
 | [1667-fix-names-in-a-table](https://github.com/radhe-8075/Leetcode/tree/main/1667-fix-names-in-a-table/) | Easy |
 | [1683-invalid-tweets](https://github.com/radhe-8075/Leetcode/tree/main/1683-invalid-tweets/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/radhe-8075/Leetcode/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
+| [1978-employees-whose-manager-left-the-company](https://github.com/radhe-8075/Leetcode/tree/main/1978-employees-whose-manager-left-the-company/) | Easy |
 | [3482-analyze-organization-hierarchy](https://github.com/radhe-8075/Leetcode/tree/main/3482-analyze-organization-hierarchy/) | Hard |
 ## Math
 | Problem Name | Difficulty |
