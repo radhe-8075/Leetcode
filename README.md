@@ -177,6 +177,7 @@ Problem statements belong to their respective owners. This repository is for per
 | [0180-consecutive-numbers](https://github.com/radhe-8075/Leetcode/tree/main/0180-consecutive-numbers/) | Medium |
 | [0181-employees-earning-more-than-their-managers](https://github.com/radhe-8075/Leetcode/tree/main/0181-employees-earning-more-than-their-managers/) | Easy |
 | [0182-duplicate-emails](https://github.com/radhe-8075/Leetcode/tree/main/0182-duplicate-emails/) | Easy |
+| [0184-department-highest-salary](https://github.com/radhe-8075/Leetcode/tree/main/0184-department-highest-salary/) | Medium |
 | [0196-delete-duplicate-emails](https://github.com/radhe-8075/Leetcode/tree/main/0196-delete-duplicate-emails/) | Easy |
 | [0262-trips-and-users](https://github.com/radhe-8075/Leetcode/tree/main/0262-trips-and-users/) | Hard |
 | [0584-find-customer-referee](https://github.com/radhe-8075/Leetcode/tree/main/0584-find-customer-referee/) | Easy |
