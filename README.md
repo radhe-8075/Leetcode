@@ -194,6 +194,7 @@ Problem statements belong to their respective owners. This repository is for per
 | [1148-article-views-i](https://github.com/radhe-8075/Leetcode/tree/main/1148-article-views-i/) | Easy |
 | [1193-monthly-transactions-i](https://github.com/radhe-8075/Leetcode/tree/main/1193-monthly-transactions-i/) | Medium |
 | [1280-students-and-examinations](https://github.com/radhe-8075/Leetcode/tree/main/1280-students-and-examinations/) | Easy |
+| [1327-list-the-products-ordered-in-a-period](https://github.com/radhe-8075/Leetcode/tree/main/1327-list-the-products-ordered-in-a-period/) | Easy |
 | [1341-movie-rating](https://github.com/radhe-8075/Leetcode/tree/main/1341-movie-rating/) | Medium |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/radhe-8075/Leetcode/tree/main/1378-replace-employee-id-with-the-unique-identifier/) | Easy |
 | [1527-patients-with-a-condition](https://github.com/radhe-8075/Leetcode/tree/main/1527-patients-with-a-condition/) | Easy |
