@@ -129,6 +129,7 @@ Problem statements belong to their respective owners. This repository is for per
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/radhe-8075/Leetcode/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/radhe-8075/Leetcode/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0636-exclusive-time-of-functions](https://github.com/radhe-8075/Leetcode/tree/main/0636-exclusive-time-of-functions/) | Medium |
+| [0643-maximum-average-subarray-i](https://github.com/radhe-8075/Leetcode/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0645-set-mismatch](https://github.com/radhe-8075/Leetcode/tree/main/0645-set-mismatch/) | Easy |
 | [0704-binary-search](https://github.com/radhe-8075/Leetcode/tree/main/0704-binary-search/) | Easy |
 | [0867-transpose-matrix](https://github.com/radhe-8075/Leetcode/tree/main/0867-transpose-matrix/) | Easy |
@@ -299,6 +300,7 @@ Problem statements belong to their respective owners. This repository is for per
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0643-maximum-average-subarray-i](https://github.com/radhe-8075/Leetcode/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/radhe-8075/Leetcode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
