@@ -257,6 +257,7 @@ Problem statements belong to their respective owners. This repository is for per
 | [0392-is-subsequence](https://github.com/radhe-8075/Leetcode/tree/main/0392-is-subsequence/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/radhe-8075/Leetcode/tree/main/1768-merge-strings-alternately/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/radhe-8075/Leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/radhe-8075/Leetcode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -279,6 +280,7 @@ Problem statements belong to their respective owners. This repository is for per
 | [1768-merge-strings-alternately](https://github.com/radhe-8075/Leetcode/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/radhe-8075/Leetcode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/radhe-8075/Leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/radhe-8075/Leetcode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
