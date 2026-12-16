@@ -1,19 +1,30 @@
 class Solution {
     public boolean isPalindrome(String s) {
-        s=s.toLowerCase();
-        StringBuilder ns=new StringBuilder("");
-        for(int i=0; i<s.length(); i++){
-            char ch=s.charAt(i);
-            if(ch>='a' && ch<='z' || ch>='0' && ch<='9'){
-                ns.append(ch);
+
+        int left = 0;
+        int right = s.length() - 1;
+
+        while (left < right) {
+
+            if (!Character.isLetterOrDigit(s.charAt(left))) {
+                left++;
+            }
+            else if (!Character.isLetterOrDigit(s.charAt(right))) {
+                right--;
+            }
+            else {
+                char a = Character.toLowerCase(s.charAt(left));
+                char b = Character.toLowerCase(s.charAt(right));
+
+                if (a != b) {
+                    return false;
+                }
+
+                left++;
+                right--;
             }
         }
-         
-         return checkPalin(ns.toString());
 
-    }
-    boolean checkPalin(String s){
-       String rev=new StringBuilder(s).reverse().toString();
-        return s.equals(rev);
+        return true;
     }
 }
