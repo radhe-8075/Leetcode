@@ -254,6 +254,7 @@ Problem statements belong to their respective owners. This repository is for per
 | [0011-container-with-most-water](https://github.com/radhe-8075/Leetcode/tree/main/0011-container-with-most-water/) | Medium |
 | [0027-remove-element](https://github.com/radhe-8075/Leetcode/tree/main/0027-remove-element/) | Easy |
 | [0088-merge-sorted-array](https://github.com/radhe-8075/Leetcode/tree/main/0088-merge-sorted-array/) | Easy |
+| [0125-valid-palindrome](https://github.com/radhe-8075/Leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0189-rotate-array](https://github.com/radhe-8075/Leetcode/tree/main/0189-rotate-array/) | Medium |
 | [0234-palindrome-linked-list](https://github.com/radhe-8075/Leetcode/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0283-move-zeroes](https://github.com/radhe-8075/Leetcode/tree/main/0283-move-zeroes/) | Easy |
@@ -272,6 +273,7 @@ Problem statements belong to their respective owners. This repository is for per
 | [0032-longest-valid-parentheses](https://github.com/radhe-8075/Leetcode/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0043-multiply-strings](https://github.com/radhe-8075/Leetcode/tree/main/0043-multiply-strings/) | Medium |
 | [0058-length-of-last-word](https://github.com/radhe-8075/Leetcode/tree/main/0058-length-of-last-word/) | Easy |
+| [0125-valid-palindrome](https://github.com/radhe-8075/Leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0383-ransom-note](https://github.com/radhe-8075/Leetcode/tree/main/0383-ransom-note/) | Easy |
 | [0392-is-subsequence](https://github.com/radhe-8075/Leetcode/tree/main/0392-is-subsequence/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/radhe-8075/Leetcode/tree/main/0678-valid-parenthesis-string/) | Medium |
