@@ -243,6 +243,7 @@ Problem statements belong to their respective owners. This repository is for per
 | [0050-powx-n](https://github.com/radhe-8075/Leetcode/tree/main/0050-powx-n/) | Medium |
 | [0060-permutation-sequence](https://github.com/radhe-8075/Leetcode/tree/main/0060-permutation-sequence/) | Hard |
 | [0062-unique-paths](https://github.com/radhe-8075/Leetcode/tree/main/0062-unique-paths/) | Medium |
+| [0069-sqrtx](https://github.com/radhe-8075/Leetcode/tree/main/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/radhe-8075/Leetcode/tree/main/0070-climbing-stairs/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/radhe-8075/Leetcode/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0168-excel-sheet-column-title](https://github.com/radhe-8075/Leetcode/tree/main/0168-excel-sheet-column-title/) | Easy |
@@ -341,6 +342,7 @@ Problem statements belong to their respective owners. This repository is for per
 | [0033-search-in-rotated-sorted-array](https://github.com/radhe-8075/Leetcode/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/radhe-8075/Leetcode/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/radhe-8075/Leetcode/tree/main/0035-search-insert-position/) | Easy |
+| [0069-sqrtx](https://github.com/radhe-8075/Leetcode/tree/main/0069-sqrtx/) | Easy |
 | [0162-find-peak-element](https://github.com/radhe-8075/Leetcode/tree/main/0162-find-peak-element/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/radhe-8075/Leetcode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0367-valid-perfect-square](https://github.com/radhe-8075/Leetcode/tree/main/0367-valid-perfect-square/) | Easy |
@@ -553,4 +555,8 @@ Problem statements belong to their respective owners. This repository is for per
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0459-repeated-substring-pattern](https://github.com/radhe-8075/Leetcode/tree/main/0459-repeated-substring-pattern/) | Easy |
+## Newton's Method
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0069-sqrtx](https://github.com/radhe-8075/Leetcode/tree/main/0069-sqrtx/) | Easy |
 <!---LeetCode Topics End-->
