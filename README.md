@@ -255,6 +255,7 @@ Problem statements belong to their respective owners. This repository is for per
 | [0258-add-digits](https://github.com/radhe-8075/Leetcode/tree/main/0258-add-digits/) | Easy |
 | [0263-ugly-number](https://github.com/radhe-8075/Leetcode/tree/main/0263-ugly-number/) | Easy |
 | [0292-nim-game](https://github.com/radhe-8075/Leetcode/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/radhe-8075/Leetcode/tree/main/0319-bulb-switcher/) | Medium |
 | [0367-valid-perfect-square](https://github.com/radhe-8075/Leetcode/tree/main/0367-valid-perfect-square/) | Easy |
 | [0412-fizz-buzz](https://github.com/radhe-8075/Leetcode/tree/main/0412-fizz-buzz/) | Easy |
 | [0415-add-strings](https://github.com/radhe-8075/Leetcode/tree/main/0415-add-strings/) | Easy |
@@ -566,6 +567,7 @@ Problem statements belong to their respective owners. This repository is for per
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/radhe-8075/Leetcode/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/radhe-8075/Leetcode/tree/main/0319-bulb-switcher/) | Medium |
 ## Minimax
 | Problem Name | Difficulty |
 | ------- | ------- |
