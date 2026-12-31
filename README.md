@@ -258,6 +258,7 @@ Problem statements belong to their respective owners. This repository is for per
 | [0292-nim-game](https://github.com/radhe-8075/Leetcode/tree/main/0292-nim-game/) | Easy |
 | [0319-bulb-switcher](https://github.com/radhe-8075/Leetcode/tree/main/0319-bulb-switcher/) | Medium |
 | [0326-power-of-three](https://github.com/radhe-8075/Leetcode/tree/main/0326-power-of-three/) | Easy |
+| [0342-power-of-four](https://github.com/radhe-8075/Leetcode/tree/main/0342-power-of-four/) | Easy |
 | [0367-valid-perfect-square](https://github.com/radhe-8075/Leetcode/tree/main/0367-valid-perfect-square/) | Easy |
 | [0412-fizz-buzz](https://github.com/radhe-8075/Leetcode/tree/main/0412-fizz-buzz/) | Easy |
 | [0415-add-strings](https://github.com/radhe-8075/Leetcode/tree/main/0415-add-strings/) | Easy |
@@ -503,6 +504,7 @@ Problem statements belong to their respective owners. This repository is for per
 | [0206-reverse-linked-list](https://github.com/radhe-8075/Leetcode/tree/main/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/radhe-8075/Leetcode/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0326-power-of-three](https://github.com/radhe-8075/Leetcode/tree/main/0326-power-of-three/) | Easy |
+| [0342-power-of-four](https://github.com/radhe-8075/Leetcode/tree/main/0342-power-of-four/) | Easy |
 | [0509-fibonacci-number](https://github.com/radhe-8075/Leetcode/tree/main/0509-fibonacci-number/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
@@ -514,6 +516,7 @@ Problem statements belong to their respective owners. This repository is for per
 | ------- | ------- |
 | [0136-single-number](https://github.com/radhe-8075/Leetcode/tree/main/0136-single-number/) | Easy |
 | [0137-single-number-ii](https://github.com/radhe-8075/Leetcode/tree/main/0137-single-number-ii/) | Medium |
+| [0342-power-of-four](https://github.com/radhe-8075/Leetcode/tree/main/0342-power-of-four/) | Easy |
 | [0389-find-the-difference](https://github.com/radhe-8075/Leetcode/tree/main/0389-find-the-difference/) | Easy |
 | [0645-set-mismatch](https://github.com/radhe-8075/Leetcode/tree/main/0645-set-mismatch/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/radhe-8075/Leetcode/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
